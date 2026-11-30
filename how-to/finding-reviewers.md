@@ -41,10 +41,16 @@ piece this information together by searching `PyPI`, `Conda` / `Conda-forge`
 and the potential reviewer’s GitHub page and general online presence (personal
 website, social media profiles).
 
-* Has not reviewed a package for us within the last 6 months.
 * Some package development/contribution experience.
 * Some domain experience in the field of the package or data source.
 * No [conflicts of interest](coi).
+
+:::{tip}
+When possible, we suggest choosing reviewers who have not reviewed a package
+for us within the last 6 months. This helps spread the review load across our
+community and avoids burning out our volunteers. This is a suggestion rather
+than a strict requirement.
+:::
 
 Standard reviews should have at least two reviewers; publication fast-track reviews may proceed with one.
 
