@@ -46,7 +46,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Itim&family=Poppins:wght@400;700&family=Work+Sans:wght@400;700" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/pyos.css?v=d6812f4d" />
   
   <!-- So that users can add custom icons -->
@@ -60,7 +60,7 @@
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'how-to/peer-review-lead';</script>
     <script src="../_static/matomo.js?v=918da087"></script>
     <link rel="canonical" href="https://www.pyopensci.org/software-peer-review/how-to/peer-review-lead.html" />
@@ -509,16 +509,16 @@ Make sure that you have access to the:</p>
 <p>Ideally, you should check in on peer reviews weekly or every other week, depending on the volume of reviews submitted. We anticipate that your time allocation in this role will be 4-8 hours a month. Some months may require additional hours if we are working on new policies. Others you may simply be checking in on the review process.</p>
 <p>Keep an eye on a few things when you check in:</p>
 <section id="dashboard-check-the-date-the-comment-date-for-every-review">
-<h3>1. Dashboard: check the date the comment date for every review<a class="headerlink" href="#dashboard-check-the-date-the-comment-date-for-every-review" title="Link to this heading">#</a></h3>
+<span id="1-dashboard-check-the-date-the-comment-date-for-every-review"></span><h3>1. Dashboard: check the date the comment date for every review<a class="headerlink" href="#dashboard-check-the-date-the-comment-date-for-every-review" title="Link to this heading">#</a></h3>
 <p>Before you begin, ensure the peer review dashboard is up to date. At the top of the dashboard, you will see the <strong>Last Updated</strong> date. The metrics repository has a cron job that runs weekly to update review status metrics. If the date at the top of the page is older than 1-2 weeks, likely, a pull request, <a class="reference external" href="https://github.com/pyOpenSci/metrics/pull/147">similar to this one</a> needs to be merged. Go ahead and merge that PR if one exists. If the dashboard date is old and there is no open PR to merge, our cron job has likely failed. In that case, please leave a note in our Slack <code class="docutils literal notranslate"><span class="pre">#pyos-maintainers-infrastructure</span></code> channel. Our infrastructure lead can investigate and resolve any issues that arise with our build.</p>
 <img alt="Dashboard last updated date" src="../_images/peer-review-metrics-dashboard.png" />
 </section>
 <section id="check-in-on-prereview-checks">
-<h3>2. Check in on prereview checks<a class="headerlink" href="#check-in-on-prereview-checks" title="Link to this heading">#</a></h3>
+<span id="2-check-in-on-prereview-checks"></span><h3>2. Check in on prereview checks<a class="headerlink" href="#check-in-on-prereview-checks" title="Link to this heading">#</a></h3>
 <p>Next, check in on the prereview checks by sorting the <a class="reference external" href="https://www.pyopensci.org/metrics/peer-review/current-review-status.html#all-open-reviews">all-open-reviews table</a> table on the <strong>Active_Status</strong> column. Sometimes our Editor in Chief becomes overwhelmed with too many submissions at once. It’s easy to forget that they are also able to <a class="reference internal" href="editor-in-chief-guide.html#pre-review-checks"><span class="std std-ref">delegate the prereview checks to another editor on the team</span></a> if they fall behind. You can remind them and even help them find other editors to step in if needed.</p>
 </section>
 <section id="identify-and-check-in-on-stalled-reviews">
-<h3>3. Identify and check in on stalled reviews<a class="headerlink" href="#identify-and-check-in-on-stalled-reviews" title="Link to this heading">#</a></h3>
+<span id="3-identify-and-check-in-on-stalled-reviews"></span><h3>3. Identify and check in on stalled reviews<a class="headerlink" href="#identify-and-check-in-on-stalled-reviews" title="Link to this heading">#</a></h3>
 <p>The <a class="reference external" href="https://www.pyopensci.org/metrics/peer-review/current-review-status.html#all-open-reviews">All Open Reviews</a> section of this page will also help you keep tabs on the current activity status of our reviews.</p>
 <p>Check out the <strong>The last date a comment was left on a review.</strong> You can sort the table by this column to see the date that someone last commented on the issue.</p>
 <p>If a review has been quiet for over a month, it’s a good idea to check in on things. You can either leave a note on the issue to see if anyone responds (this is ideal, as you can then track when someone responds to the issue or if you were the last person to respond!). If momentum is not gained by leaving a note for the editor and reviewers on the issue, then follow up with the editor in Slack after 2 weeks to see if they need some support. If Slack doesn’t work normally, email works as a last attempt to connect with the editor.</p>
@@ -526,13 +526,13 @@ Make sure that you have access to the:</p>
 <p>In some cases a review hasn’t moved forward because the editor is struggling to find reviewers. <a class="reference internal" href="finding-reviewers.html"><span class="std std-doc">This page</span></a> will help you with some tips on helping an editor find reviewers. Sometimes this is as easy as posting in our pyOpenSci #software-review channel. Other times we might need to run a call for reviewers.</p>
 </section>
 <section id="check-the-reviews-seeking-editors-section">
-<h3>4. Check the reviews seeking editors section<a class="headerlink" href="#check-the-reviews-seeking-editors-section" title="Link to this heading">#</a></h3>
+<span id="4-check-the-reviews-seeking-editors-section"></span><h3>4. Check the reviews seeking editors section<a class="headerlink" href="#check-the-reviews-seeking-editors-section" title="Link to this heading">#</a></h3>
 <p>The <a class="reference external" href="https://www.pyopensci.org/metrics/peer-review/current-review-status.html#editors-needed"><strong>Editors Needed</strong> section of the dashboard</a> is useful for you to check in and see how the Editor in Chief (EiC) is doing. In some cases, the Editor in Chief needs support in onboarding a new editor. If packages are seeking editors for more than a month, it’s time to check in. Sometimes, all that is needed is for the package to have an editor, but the YAML at the top of the issue hasn’t been filled out properly. This is an easy fix - just add the editor to the <code class="docutils literal notranslate"><span class="pre">editor:</span></code> field at the top of the issue. In other cases, we may need to run a call for more editors. In that case, you can consult
 * Post in the software-review channel to see if anyone in our Slack community is interested in stepping into an editorial role
 * Please reach out to the Executive Director about posting on social media to find a new editor to join our team. <a class="reference external" href="https://forms.gle/VEUxEzN6YmeWSb6t8">The editorial signup form can be found here</a>, and the responses (names, emails, and domains only) to that form can be provided to you by the Executive Director upon request. It’s not publicly shared to maintain the privacy of those who sign up to volunteer with us.</p>
 </section>
 <section id="annual-editorial-team-engagement-check">
-<h3>5. Annual editorial team engagement check<a class="headerlink" href="#annual-editorial-team-engagement-check" title="Link to this heading">#</a></h3>
+<span id="5-annual-editorial-team-engagement-check"></span><h3>5. Annual editorial team engagement check<a class="headerlink" href="#annual-editorial-team-engagement-check" title="Link to this heading">#</a></h3>
 <p>Once a year, the Peer Review Lead should check in with the editorial team to ensure editors are still engaged and available to continue in their roles. This can be done by:</p>
 <ul class="simple">
 <li><p>Sending an email to the editorial team, or</p></li>

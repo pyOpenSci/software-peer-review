@@ -46,7 +46,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Itim&family=Poppins:wght@400;700&family=Work+Sans:wght@400;700" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/pyos.css?v=d6812f4d" />
   
   <!-- So that users can add custom icons -->
@@ -60,7 +60,7 @@
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'how-to/first-time-reviewer';</script>
     <script src="../_static/matomo.js?v=918da087"></script>
     <link rel="canonical" href="https://www.pyopensci.org/software-peer-review/how-to/first-time-reviewer.html" />
@@ -459,7 +459,7 @@
 Consistent style makes code easier to read and maintain for the whole community. Linters also catch real bugs — undefined variables, unused imports, and unreachable code are all things they flag. You can read more about pyOpenSci’s expectations in the <a class="reference external" href="https://www.pyopensci.org/python-package-guide/package-structure-code/code-style-linting-format.html">packaging guide’s code style section</a>.</p>
 </div></blockquote>
 <section id="common-tools-you-ll-see-in-pyopensci-packages">
-<h3>Common tools you’ll see in pyOpenSci packages<a class="headerlink" href="#common-tools-you-ll-see-in-pyopensci-packages" title="Link to this heading">#</a></h3>
+<span id="common-tools-youll-see-in-pyopensci-packages"></span><h3>Common tools you’ll see in pyOpenSci packages<a class="headerlink" href="#common-tools-you-ll-see-in-pyopensci-packages" title="Link to this heading">#</a></h3>
 <ul class="simple">
 <li><p><strong>ruff</strong> — A fast, modern linter and formatter gaining wide adoption in the scientific Python community. (<a class="reference external" href="https://docs.astral.sh/ruff/">docs.astral.sh/ruff</a>)</p></li>
 <li><p><strong>flake8</strong> — Checks PEP 8 rules and common errors. Long-established and still widely used. (<a class="reference external" href="https://flake8.pycqa.org/">flake8.pycqa.org</a>)</p></li>
@@ -568,7 +568,7 @@ Python docstrings can be written in different styles — the most common in scie
 </ul>
 </section>
 <section id="id1">
-<h3>What to look for as a reviewer<a class="headerlink" href="#id1" title="Link to this heading">#</a></h3>
+<span id="what-to-look-for-as-a-reviewer-1"></span><h3>What to look for as a reviewer<a class="headerlink" href="#id1" title="Link to this heading">#</a></h3>
 <p>As a reviewer you won’t need to build the docs locally. Here’s what to check:</p>
 <ul class="simple">
 <li><p>Is there a <code class="docutils literal notranslate"><span class="pre">docs/</span></code> folder with a <code class="docutils literal notranslate"><span class="pre">conf.py</span></code> and at least one index file?</p></li>
@@ -583,7 +583,7 @@ If a public function appears in the source code but is missing from the API docs
 </div></blockquote>
 </section>
 <section id="id2">
-<h3>Example configuration<a class="headerlink" href="#id2" title="Link to this heading">#</a></h3>
+<span id="example-configuration-1"></span><h3>Example configuration<a class="headerlink" href="#id2" title="Link to this heading">#</a></h3>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># A minimal docs/conf.py</span>
 <span class="n">extensions</span> <span class="o">=</span> <span class="p">[</span>
     <span class="s2">"sphinx.ext.autodoc"</span><span class="p">,</span>   <span class="c1"># pulls docstrings into the API reference</span>
@@ -595,7 +595,7 @@ If a public function appears in the source code but is missing from the API docs
 </div>
 </section>
 <section id="id3">
-<h3>Further reading<a class="headerlink" href="#id3" title="Link to this heading">#</a></h3>
+<span id="further-reading-1"></span><h3>Further reading<a class="headerlink" href="#id3" title="Link to this heading">#</a></h3>
 <ul class="simple">
 <li><p><a class="reference external" href="https://www.pyopensci.org/python-package-guide/documentation/hosting-tools/sphinx-python-package-documentation-tools.html">Using Sphinx to build Python package documentation</a> — pyOpenSci packaging guide</p></li>
 <li><p><a class="reference external" href="https://www.pyopensci.org/python-package-guide/documentation/hosting-tools/intro.html">Tools to build and host your documentation</a> — pyOpenSci packaging guide</p></li>
