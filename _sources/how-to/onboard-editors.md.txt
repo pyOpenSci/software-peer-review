@@ -243,7 +243,8 @@ the organization invitation.
 If someone can't join the organization, add them to
 [`data/manual-editorial-roster.yml`](https://github.com/pyOpenSci/pyopensci.github.io/blob/main/data/manual-editorial-roster.yml)
 in the website repository instead of a GitHub team. That's the only editorial
-file you should ever edit by hand.
+roster file you should ever edit by hand. To fix how someone's name appears,
+see [check that it worked](#check-that-it-worked).
 :::
 
 ### How the website updates
@@ -291,6 +292,11 @@ pull request, they should appear on the
 [editorial board page](https://www.pyopensci.org/about-peer-review/index.html#meet-our-editorial-board).
 If they don't, check that they accepted the invite and that they're on the
 right team.
+
+We pull names from GitHub profiles, so a new editor's name may be missing or
+only show their first name. You or the new editor can open a pull request to
+[update their name on the website](https://www.pyopensci.org/handbook/community/infrastructure/data-process.html#update-your-name).
+There's no need to edit `editorial-board.yml`.
 
 ## Invite a guest editor to join the board
 

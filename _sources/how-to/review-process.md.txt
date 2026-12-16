@@ -296,7 +296,7 @@ Once the review is complete, you can close the issue. Before doing that:
 
 - Check the pyOpenSci website to ensure:
   - The package was added to the [pyOpenSci website](https://www.pyopensci.org/python-packages/).
-  - Reviewers and maintainers are listed on the [contributors page](https://www.pyopensci.org/our-community/).
+  - Reviewers and maintainers are listed on the [contributors page](https://www.pyopensci.org/our-community/). If a name is missing or incomplete, they can [update it with a pull request](https://www.pyopensci.org/handbook/community/infrastructure/data-process.html#update-your-name).
   - Make sure the YAML at the top of the issue is filled out and up to date.
 
 - If JOSS approves the package, be sure that the issue is tagged with `7/JOSS-approved` and that the archive / DOI information at the top is updated with the JOSS archive before closing the issue.
