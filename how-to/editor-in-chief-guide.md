@@ -210,6 +210,7 @@ Follow the [onboarding guide](onboard-editors.md), and complete the full
 * GitHub access
 * Slack access
 * Everything needed to manage the review
+* Their full name on the website ([how to update a name](https://www.pyopensci.org/handbook/community/infrastructure/data-process.html#update-your-name))
 
 [Share this document with any new editor to help them get started.](https://docs.google.com/document/d/1UfG1Fe5wSiEAObvqNMT4etZ5sx7QXzW0f8mozKyK1NE/edit?tab=t.0)
 
