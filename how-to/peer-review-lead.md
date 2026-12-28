@@ -5,6 +5,7 @@ There are several resources that will help you with this role.
 Make sure that you have access to the:
 
 * shared Google folder that contains a list of editors and reviewers who have recently signed up to participate in our review process
+* private onboarding and offboarding checklist spreadsheet. Editors in Chief, the Peer Review Lead, and the Community Manager use it to make sure individual editors are onboarded and offboarded correctly. It is kept private because it may contain personal information.
 * Check out our [peer review status dashboard](https://www.pyopensci.org/metrics/peer-review/peer-review-status-dashboard.html) for the state of peer review
 * [Check out our editorial dashboard](https://www.pyopensci.org/metrics/peer-review/editorial-dashboard.html) to get a sense of how many of our editors are busy, and who might be available to lead a review.
 * Check out the current review status for the [current state of peer review](https://www.pyopensci.org/metrics/peer-review/current-review-status.html)
@@ -15,7 +16,7 @@ The Peer Review Lead is responsible for keeping the software review process movi
 
 * Keeping the review process moving forward by checking in on stalled reviews and supporting the editorial team.
 * Ensuring a diverse and active editorial board.
-* Onboarding and offboarding editors (see the [Onboarding & Offboarding Guide](onboard-editors)).
+* Supporting the Editor in Chief team when they recruit for a package that needs an editor, and when they onboard and offboard editors (see the [Onboarding & Offboarding Guide](onboard-editors)).
 * Making updates to the [pyOpenSci Software Peer Review Guide](https://www.pyopensci.org/software-peer-review/) as needed.
 * Updating [software peer review policies](https://www.pyopensci.org/software-peer-review/our-process/policies.html) as needed.
 * Helping editors find reviewers as necessary.
@@ -64,9 +65,10 @@ In some cases a review hasn't moved forward because the editor is struggling to 
 
 ### 4. Check the reviews seeking editors section
 
-The [**Editors Needed** section of the dashboard](https://www.pyopensci.org/metrics/peer-review/current-review-status.html#editors-needed) is useful for you to check in and see how the Editor in Chief (EiC) is doing. In some cases, the Editor in Chief needs support in onboarding a new editor. If packages are seeking editors for more than a month, it's time to check in. Sometimes, all that is needed is for the package to have an editor, but the YAML at the top of the issue hasn't been filled out properly. This is an easy fix - just add the editor to the `editor:` field at the top of the issue. In other cases, we may need to run a call for more editors. In that case, you can consult
+The [**Editors Needed** section of the dashboard](https://www.pyopensci.org/metrics/peer-review/current-review-status.html#editors-needed) is useful for you to check in and see how the Editor in Chief (EiC) is doing. Recruiting editors in general is your job. When a package needs an editor, the EiC team does that recruiting, and you support them. The EiC team also onboards new editors. If packages are seeking editors for more than a month, it's time to check in. Sometimes, all that is needed is for the package to have an editor, but the YAML at the top of the issue hasn't been filled out properly. This is an easy fix - just add the editor to the `editor:` field at the top of the issue. In other cases, the EiC team may need to run a call for more editors. You can help them:
+    * Check recent responses to the [editor signup form](https://forms.gle/VEUxEzN6YmeWSb6t8). Responses are not publicly shared, to maintain the privacy of those who sign up to volunteer with us.
     * Post in the software-review channel to see if anyone in our Slack community is interested in stepping into an editorial role
-    * Please reach out to the Executive Director about posting on social media to find a new editor to join our team. [The editorial signup form can be found here](https://forms.gle/VEUxEzN6YmeWSb6t8), and the responses (names, emails, and domains only) to that form can be provided to you by the Executive Director upon request. It's not publicly shared to maintain the privacy of those who sign up to volunteer with us.
+    * Ask the Community Manager, with support from the Social Media Lead, to post on social media to find a new editor to join our team. Include a link to the [editor signup form](https://forms.gle/VEUxEzN6YmeWSb6t8).
 
 ### 5. Annual editorial team engagement check
 

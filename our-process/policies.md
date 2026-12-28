@@ -259,7 +259,7 @@ day-to-day tool maintenance unless someone in the community is explicitly added 
 a project collaborator.
 
 If you need to step down from maintaining your accepted pyOpenSci package,
-please promptly notify the pyOpenSci Editor-in-Chief or Software Review Lead.
+please promptly notify the pyOpenSci Editor-in-Chief or Peer Review Lead.
 pyOpenSci will collaborate with you to either:
 
 * Find a new maintainer or
