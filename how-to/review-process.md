@@ -90,6 +90,7 @@ Each review needs reviewers assigned before it can proceed.
 - Packages eligible for the publication fast-track pathway may proceed with one reviewer.
 - Find reviewers within **two weeks of responding to the issue as the editor**.
 - See [Finding Reviewers](finding-reviewers.md) for tips on where to look and template language for keeping the author up-to-date.
+- New reviewers should fill out the [reviewer signup form](https://forms.gle/GHfxvmS47nQFDcBM6) before they start. If someone is already connected to pyOpenSci, it is not a big deal if they skip the form.
 ```{admonition} Diversity in the editorial & reviewer team is important
 :class: important
 

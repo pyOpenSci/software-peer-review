@@ -5,6 +5,10 @@ is important that they are successfully onboarded.
 
 For finding reviewers, please read the [Finding Reviewers](finding-reviewers.md) guide.
 
+New reviewers should fill out the
+[reviewer signup form](https://forms.gle/GHfxvmS47nQFDcBM6) before they start.
+The Peer Review Lead follows up with new signups.
+
 Below, we discuss processes for onboarding reviewers and making sure they are supported during the peer review process.
 
 ## Inviting Reviewers
@@ -36,7 +40,7 @@ If a new reviewer is interested in becoming a reviewer but would like some
 support, do the following:
 
 1. The Editor can lead the effort to find mentors for the new reviewers by posting in the `#software-review` Slack channel for help.
-2. If the Editor needs support in finding a mentor, they can contact the **EiC** or **peer review lead** for guidance.
+2. If the Editor needs support in finding a mentor, they can contact the **EiC** or **Peer Review Lead** for guidance.
 
 ### Once a Mentor is Identified
 

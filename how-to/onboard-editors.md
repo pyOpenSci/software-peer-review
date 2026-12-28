@@ -171,7 +171,7 @@ can help. Reach out in a private Slack message or by email at
 Before onboarding, make sure the new reviewer or editor has filled out the
 right form:
 
-* [Reviewer signup form](https://docs.google.com/forms/d/e/1FAIpQLSeVf-L_1-jYeO84OvEE8UemEoCmIiD5ddP_aO8S90vb7srADQ/viewform)
+* [Reviewer signup form](https://forms.gle/GHfxvmS47nQFDcBM6)
 * [Editor signup form](https://forms.gle/VEUxEzN6YmeWSb6t8)
 :::
 
