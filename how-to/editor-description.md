@@ -4,63 +4,46 @@ Thank you for your time in serving as an editor for a pyOpenSci package! Below, 
 information about the role that editors have in the
 pyOpenSci Python open peer review process.
 
-## Experience needed to become an editor
+## How editors join
 
-Editors generally should:
+Editors may join in two ways:
 
-- Have completed a review for _at least_ 1 package for pyOpenSci.
-- Have some experience with open-source software that supports the scientific
-  Python community. This experience could be maintaining or contributing to packages. It could also be experience related to usability of open-source software and/or documentation, tutorials, etc. Alternatively, it could involve participation in the broader scientific Python community in another capacity.
-
-## Two types of editors
-
-There are two types of editors involved in our open peer review process:
-
-- Guest editors and
-- Full editors
+- Some editors join with the intention to serve as editor for multiple package reviews over time.
+- A **guest editor** is recruited to lead one specific package review, with
+  the plan to step away afterwards.
 
 Both types of editors are considered a part of the editorial board for
-pyOpenSci. The significant differences between guest and full editors are:
+pyOpenSci. 
 
-- A guest editor may only join the board for a single review.
-- A guest editor may be new to pyOpenSci's review process and thus require a bit more support in their first review.
+After a guest editor's review, the Editor-in-Chief checks in with them. If they have changed their mind and want to continue on as an editor, 
+they are welcome to do so, provided both parties feel like it's a healthy fit. Similarly, an Editor-in-Chief will also check in with editors 
+who joined intending to review multiple packages, to see if that's still something that both parties want. 
 
-### Guest editors
+New editors, including guest editors, may need extra support on a first review. pyOpenSci offers mentorship for that.
 
-A guest editor is invited to lead a review in the
-case where we need specific expertise for a single review. We also consider editors who are
-performing their first review as guest editors, as they may require more
-guidance or mentorship to complete the review (if they are new to our organization).
+## Experience needed to become an editor
 
-New editors who wish to continue as full editors for pyOpenSci may do so
-as long as both parties (pyOpenSci and the guest editors) feel like it is a
-healthy fit for them and the organization.
+Editors generally should have experience with the pyOpenSci package review process. This can take the form of:
 
-### "Full" editors
+- completing a review for _at least_ 1 package for pyOpenSci
+- submitting a package and going through the pyOpenSci review process
+- reviewing for an organization such as JOSS or rOpenSci
 
-A full editor is most often someone who has experience with the
-pyOpenSci open package review process. A full editor ideally:
-
-- has completed a review for _at least_ 1 package for pyOpenSci
-- and/or has submitted and gone through the pyOpenSci package review process
-- and/or has experience reviewing for an organization such as JOSS or rOpenSci.
-
-We also appreciate when editors have experience working with or in the
-Python open source software community, be it maintaining packages, contributing to
-packages, or supporting the community. However, prior open source experience is not required. pyOpenSci offers many opportunities to get started as a contributor to open source.
+Ideally an editor also has some experience with open-source software that supports the scientific Python community. This experience could be maintaining or contributing to packages. It could also be experience related to usability of open-source software and/or documentation, tutorials, etc. Alternatively, it could involve participation in the broader scientific Python community in another capacity.
 
 ```{note}
-There could be certain situations when an editor is onboarded with less experience! The above are simply guidelines that we like to follow.
+There could be certain situations when an editor is onboarded with less experience! For example, guest editors are less likely to have completed a review for pyOpenSci as they are often recruited from outside the community for their domain expertise. That's ok! The Editor-in-Chief and/or their mentor can can help them learn the process.
+
+The above are simply guidelines that we like to follow.
 ```
 
 ## What does an editor do? (Responsibilities)
 
-An editor is usually recruited by the Editor in Chief, other editors on the
-board, or the software review lead. [More on recruiting editors can be found here](onboard-editors.md).
-
 An editor is responsible for:
 
-- Leading the review process for 3-4 packages a year
+- Leading the review process for the package or packages they take on.
+  Regular editors typically lead 3-4 packages a year. Guest editors
+  focus on the review they were recruited for, unless they decide to continue.
 - Weighing in on group editorial decisions such as whether a package is in scope, and making updates to the pyOpenSci policies.
 
 ```{note}

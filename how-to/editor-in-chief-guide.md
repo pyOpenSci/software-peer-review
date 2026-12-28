@@ -202,7 +202,7 @@ Once you’ve selected an editor:
 
 :::{note}
 If there isn't an available editor with relevant expertise for a review, work with the [Peer
-Review Lead](https://www.pyopensci.org/handbook/governance/structure.html#peer-review-lead) to recruit a guest editor or onboard someone new.
+Review Lead](https://www.pyopensci.org/handbook/governance/structure.html#peer-review-lead) to recruit a guest editor for that package, or onboard a new editor.
 
 Follow the [onboarding guide](onboard-editors.md), and complete the full
 [onboarding process](onboarding-a-new-editor) to ensure they have:
@@ -216,6 +216,12 @@ Follow the [onboarding guide](onboard-editors.md), and complete the full
 
 See the [editor description](editor-description.md) for more on an editor’s responsibilities. Once the editor is assigned, your
 work on the review is complete, and they will now begin identifying reviewers.
+
+If the editor is a guest editor, check in with them after the review. That
+check-in can be formal or informal. Ask whether they want to continue. If
+they do, talk through how editors choose a new package to edit, since they
+were recruited for a specific package. See
+[Check in after a guest editor's review](onboard-editors.md#check-in-after-a-guest-editors-review).
 
 :::
 

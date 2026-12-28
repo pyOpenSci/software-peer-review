@@ -223,7 +223,8 @@ a conflict of interest if:
   thesis students/advisors, or mentors.
 
 In the case where none of the associate editors can serve as editor, an
-external guest editor will be recruited to lead the package review.
+external guest editor will be recruited to lead the package review. A guest
+editor is recruited for that review and may continue afterwards if they wish.
 
 (telemetry)=
 ## Telemetry & user-informed consent
