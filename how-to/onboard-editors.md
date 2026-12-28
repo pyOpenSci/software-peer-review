@@ -17,6 +17,10 @@ You don't have to do this alone. Here's what's in place:
   all people who already know us.
 * **Editor mentorship.** New editors without prior experience get paired with
   a seasoned editor for their first review(s).
+* **A private onboarding and offboarding checklist.** The Editor in Chief
+  team, Peer Review Lead, and Community Manager use this spreadsheet to make
+  sure each editor is onboarded and offboarded correctly. It is kept private
+  because it may contain personal information.
 * **Automated website updates.** Add someone to the right GitHub team, run one
   workflow, and merge the pull request it opens. The website listing updates
   once the data are updated. See [how the website updates](#how-the-website-updates).
@@ -176,7 +180,10 @@ right form:
 
 Onboard every new editor the same way, including guest editors. As a member
 of the Editor in Chief team, you run onboarding, with support from the Peer
-Review Lead. Most of it is a warm welcome, Slack, and GitHub access.
+Review Lead. Most of it is a warm welcome, Slack, and GitHub access. Track
+each editor on the private onboarding and offboarding checklist so the EiC
+team, Peer Review Lead, and Community Manager can see that the steps are
+done.
 
 ### Onboarding call
 
@@ -374,7 +381,8 @@ editors choose a new package to edit.
 ## Offboard an editor
 
 When an editor steps down, thank them for their work first. Then update
-Slack, GitHub, and the website.
+Slack, GitHub, and the website. Record the offboarding on the private
+onboarding and offboarding checklist.
 
 **Guest editors** who have finished their review and do not plan to continue:
 

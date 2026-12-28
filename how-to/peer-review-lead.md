@@ -5,6 +5,7 @@ There are several resources that will help you with this role.
 Make sure that you have access to the:
 
 * shared Google folder that contains a list of editors and reviewers who have recently signed up to participate in our review process
+* private onboarding and offboarding checklist spreadsheet. Editors in Chief, the Peer Review Lead, and the Community Manager use it to make sure individual editors are onboarded and offboarded correctly. It is kept private because it may contain personal information.
 * Check out our [peer review status dashboard](https://www.pyopensci.org/metrics/peer-review/peer-review-status-dashboard.html) for the state of peer review
 * [Check out our editorial dashboard](https://www.pyopensci.org/metrics/peer-review/editorial-dashboard.html) to get a sense of how many of our editors are busy, and who might be available to lead a review.
 * Check out the current review status for the [current state of peer review](https://www.pyopensci.org/metrics/peer-review/current-review-status.html)
