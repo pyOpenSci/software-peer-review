@@ -23,7 +23,7 @@ pyOpenSci community, who is familiar with our organization and software peer
 review.
 
 The EiC term lasts **3 to 6 months**, or another duration agreed upon with the
-[Peer Review Lead (currently the Executive Director)](https://www.pyopensci.org/handbook/governance/structure.html#peer-review-lead). If the EiC needs to step down early, we request at least
+[Peer Review Lead](https://www.pyopensci.org/handbook/governance/structure.html#peer-review-lead). If the EiC needs to step down early, we request at least
 **two weeks’ notice** to allow time to identify and onboard a replacement.
 
 The Editor in Chief fulfills the roles discussed below:
@@ -201,12 +201,12 @@ Once you’ve selected an editor:
 3. Add the `1/editor-assigned` label to the issue
 
 :::{note}
-If there isn't an available editor with relevant expertise for a review, work with the [Peer
-Review Lead](https://www.pyopensci.org/handbook/governance/structure.html#peer-review-lead) to recruit a guest editor for that package, or onboard a new editor.
+If there isn't an available editor with relevant expertise for a review, recruit a guest editor for that package, or onboard a new editor. Recruiting for a package that needs an editor is the EiC's job. The [Peer Review Lead](https://www.pyopensci.org/handbook/governance/structure.html#peer-review-lead) recruits editors more generally, and can support this search. See [Find new editors](onboard-editors.md#find-new-editors).
 
 Follow the [onboarding guide](onboard-editors.md), and complete the full
 [onboarding process](onboarding-a-new-editor) to ensure they have:
 
+* An onboarding video call with an Editor in Chief
 * GitHub access
 * Slack access
 * Everything needed to manage the review

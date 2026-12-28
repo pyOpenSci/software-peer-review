@@ -3,15 +3,16 @@
 pyOpenSci peer review runs on volunteer editors and reviewers. Finding new
 volunteers is often the trickiest part of the process, so we've built
 resources to help you. This page is for you if you're the Editor in Chief
-(EiC) or the Software Review Lead. It walks you through finding, onboarding, managing, and offboarding editors.
+(EiC) or the Peer Review Lead. It walks you through finding, onboarding, managing, and offboarding editors.
 
 ## How we support you
 
 You don't have to do this alone. Here's what's in place:
 
-* **Your editorial board.** Ask them first. They often know great candidates.
-* **Our Community Manager.** They can post open calls, write blog posts, and
-  introduce you to people they meet in the community.
+* **Your editorial board.** They often know great candidates.
+* **Our Community Manager, with support from the Social Media Lead.** They
+  can post open calls on social media, write blog posts, and introduce you to people they
+  meet in the community.
 * **Our contributor pool.** Past authors, reviewers, and guest editors are
   all people who already know us.
 * **Editor mentorship.** New editors without prior experience get paired with
@@ -60,33 +61,39 @@ first review(s).
 
 ### Who does the recruiting
 
-Recruiting new editors and keeping the board well-balanced is the
+Recruiting editors in general, and keeping the board well-balanced, is the
 responsibility of the
-[Software Review Lead](https://www.pyopensci.org/handbook/governance/structure.html#software-review-lead),
-with support and advice from the EiC team.
+[Peer Review Lead](https://www.pyopensci.org/handbook/governance/structure.html#peer-review-lead).
+
+Most recruiting happens when a package needs an editor. In that case, the
+Editor in Chief team recruits, with support from the Peer Review Lead.
 
 ## Find new editors
 
-The Editor in Chief team and Software Review Lead work together to find and
-onboard editors, especially in scientific areas where we have gaps.
+Use the steps below whether you are the Peer Review Lead recruiting for the
+board, or an Editor in Chief looking for someone to handle a specific
+package. Look especially in scientific areas where we have gaps.
 
-### Start with your network
+### People who have already volunteered
 
-Good candidates to be editors can come from:
+Start with people who already know pyOpenSci or have offered to help:
 
-* Our existing reviewer pool
-* Your professional network. You may know people in a specific domain who
-  would be a great fit.
+* People who have filled out the
+  [editor signup form](https://forms.gle/VEUxEzN6YmeWSb6t8). The Peer Review
+  Lead can help you find recent responses.
+* Our existing reviewer pool.
 * Our
   [contributor pool](https://www.pyopensci.org/our-community/index.html#pyopensci-community-contributors),
-  which includes:
-  * Package authors and maintainers who have submitted a package for review
-  * Reviewers who have led reviews for pyOpenSci
-  * Past guest editors
+  which includes package authors and maintainers who have submitted a package for review and past guest editors.
+
+### People you or the community know
+
+* Your professional network. You may know people in a specific domain who
+  would be a great fit.
 * Colleagues who have reviewed for the Journal of Open Source Software (JOSS)
-  or rOpenSci and have Python expertise
-* Community members in the pyOpenSci Slack (post a call in
-  `#software-review`)
+  or rOpenSci and have Python expertise.
+* Domain-specific scientific communities, including our
+  [partner communities](partner-communities).
 
 ### Ask the editorial board
 
@@ -105,14 +112,24 @@ If the conversation turns to specific candidates:
 **IMPORTANT:** Give editors up to a week to chime in before you onboard a new
 editor.
 
+### Ask in Slack
+
+Post a call in `#software-review` to see whether community members are
+interested in stepping into an editorial role.
+
+### Recruit for specific domains
+
+For an Editor-in-Chief trying to recruit an editor with domain experience for a specific package, there are two additional recruiting methods we sometimes use. The first is to look up authors of papers related to the domain, and the second is to look for online communities related to the domain. You can use AI to generate leads, but in accordance with the pyOpenSci AI policy all outreach must be written by a human.
+
 ### Ask the Community Manager for help
 
-If those options don't turn up a candidate, our Community Manager can help.
-They can:
+If those options don't turn up a candidate, our Community Manager can help,
+with support from the Social Media Lead. They can:
 
 * Post about the opening on our
   [social media channels](https://www.pyopensci.org/handbook/community/social.html)
-  with a link to our editorial board sign-up form
+  with a link to the
+  [editor signup form](https://forms.gle/VEUxEzN6YmeWSb6t8)
 * Write a
   [call for editors blog post](https://www.pyopensci.org/blog/pyos-call-for-editors-may-2024.html)
   about our current needs
@@ -124,7 +141,7 @@ newsletters.
 :::
 
 To request this support, post in the public `#software-review` Slack channel
-and ping the Community Manager. Include:
+and ping the Community Manager and the Social Media Lead. Include:
 
 * That you're looking for editors
 * Any specific domains or technical skills you need, or note that it's a
@@ -138,13 +155,12 @@ what expertise you need and that this support exists, and community members
 who know potential editors can respond.
 :::
 
-The Community Manager also meets people through the broader community and
-partner communities who may make great editors or reviewers. When that
-happens, they'll pass the names along to you.
+The Community Manager also meets people through the broader community who
+may make great editors or reviewers. When that happens, they'll pass the
+names along to you.
 
-pyOpenSci also maintains a database of contributors, and the Community
-Manager can help you find people who may be a good fit. Reach out in a private
-Slack message or by email at
+If you need help searching the contributor database, the Community Manager
+can help. Reach out in a private Slack message or by email at
 [media@pyopensci.org](mailto:media@pyopensci.org).
 
 :::{note}
@@ -152,16 +168,22 @@ Before onboarding, make sure the new reviewer or editor has filled out the
 right form:
 
 * [Reviewer signup form](https://docs.google.com/forms/d/e/1FAIpQLSeVf-L_1-jYeO84OvEE8UemEoCmIiD5ddP_aO8S90vb7srADQ/viewform)
-* [Editor signup form](https://docs.google.com/forms/d/17NW0P_h8gpmzf7Fr0cAd8aEbIUWPljPfg4d7Rjs1UIE/edit)
+* [Editor signup form](https://forms.gle/VEUxEzN6YmeWSb6t8)
 :::
 
 (onboarding-a-new-editor)=
 ## Onboard a new editor
 
 Onboard every new editor the same way, including guest editors. As a member
-of the Editor in Chief team, you work with the Software Review Lead to get
-them set up. Most of it is Slack and a warm welcome. GitHub is the only
-technical part.
+of the Editor in Chief team, you run onboarding, with support from the Peer
+Review Lead. Most of it is a warm welcome, Slack, and GitHub access.
+
+### Onboarding call
+
+We usually have a video call with a new editor. An Editor in Chief runs the
+call: welcome them, answer questions, and walk through how reviews work.
+This is usual practice, not a requirement. If a call isn't possible, continue
+with the rest of onboarding.
 
 ### Slack
 
@@ -188,7 +210,7 @@ if they haven't already. It's required to join our GitHub organization.
 ### GitHub access
 
 You (as the EiC or
-[Software Review Lead](https://www.pyopensci.org/handbook/governance/structure.html#software-review-lead))
+[Peer Review Lead](https://www.pyopensci.org/handbook/governance/structure.html#peer-review-lead))
 add editors to our GitHub organization. To do so, you'll need permission to:
 
 * Invite members to the pyOpenSci organization
@@ -219,7 +241,7 @@ alone doesn't list them.
 * [`eic-team`](https://github.com/orgs/pyOpenSci/teams/eic-team): a current
   Editor in Chief
 * [`peer-review-lead`](https://github.com/orgs/pyOpenSci/teams/peer-review-lead):
-  a current Software Review Lead
+  a current Peer Review Lead
 * [`triage-team`](https://github.com/orgs/pyOpenSci/teams/triage-team): a
   current triage volunteer
 
@@ -341,7 +363,7 @@ Best,
 
 A guest editor is already on the `editorial-board` team, so continuing
 doesn't require a team change. If they take on a specialty role (Editor in
-Chief, Software Review Lead, or triage), add them to the matching team from
+Chief, Peer Review Lead, or triage), add them to the matching team from
 [GitHub access](#github-access), then update the website using
 [how the website updates](#how-the-website-updates). Announce the good news in
 `#private-editorial-team`.

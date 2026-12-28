@@ -80,8 +80,8 @@ to a review during a busy time.
 
 We welcome
 editors staying on for longer as long as they are happy serving with us and
-they get along well with other members of the editorial board, the software
-review lead and the current Editor in Chief.
+they get along well with other members of the editorial board, the Peer
+Review Lead and the current Editor in Chief.
 
 ## Closing notes about the editorial process
 
