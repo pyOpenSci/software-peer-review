@@ -20,6 +20,7 @@ The Peer Review Lead is responsible for keeping the software review process movi
 * Making updates to the [pyOpenSci Software Peer Review Guide](https://www.pyopensci.org/software-peer-review/) as needed.
 * Updating [software peer review policies](https://www.pyopensci.org/software-peer-review/our-process/policies.html) as needed.
 * Helping editors find reviewers as necessary.
+* Following up with new reviewer signups and helping those reviewers get onboarded.
 
 This role will also help manage conflicts that may arise in the software peer review process.
 

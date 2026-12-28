@@ -10,28 +10,29 @@ right people to review a scientific Python package.
 As an editor, you can find reviewers through:
 
 * Suggestions made by the submitting package authors. We suggest only using
-  one of the suggested reviewers if this is the case.
+  one of the suggested reviewers even if they have named multiple reviewers.
+* Posting in the pyOpenSci Slack `#software-review` channel.
+* Check our reviewer sign-up spreadsheet for names of people who have already
+  volunteered to review for pyOpenSci. The link for this document is pinned to
+  the pyOpenSci Slack `#private-editorial-team`.
 * Authors of existing [pyOpenSci packages](https://www.pyopensci.org/python-packages/).
 * Other [pyOpenSci contributors](https://www.pyopensci.org/our-community/).
 
 When the above doesn't work and you still need to find a reviewer:
 
-* Check our reviewer sign-up spreadsheet for names of people who have already
-  volunteered to review for pyOpenSci. The link for this document is pinned to
-  the pyOpenSci Slack `#private-editorial-team`.
 * Ping other editors for ideas.
-* Post in the pyOpenSci Slack `#software-review` channel.
 * Look for users of the package or the data source/upstream service the
   package connects to (via their opening issues in the repository, starring
   it, citing it in papers, talking about it on social media).
 * Search for authors/maintainers of related packages on [PyPI](https://pypi.org/search/).
-* Coordinate with our Community Manager to post a call for reviewers on our
-  pyOpenSci social channels.
+* Coordinate with our Community Manager, with support from the Social Media
+  Lead, to post a call for reviewers on our pyOpenSci social channels.
 
 :::{important}
 
-If you do a reviewer search, please be sure to have new reviewers first sign
-up using our [reviewer signup form](https://docs.google.com/forms/d/e/1FAIpQLSeVf-L_1-jYeO84OvEE8UemEoCmIiD5ddP_aO8S90vb7srADQ/viewform).
+New reviewers should fill out the
+[reviewer signup form](https://forms.gle/GHfxvmS47nQFDcBM6) before they start,
+including people you found by search.
 :::
 
 ## Criteria for Choosing Reviewers
