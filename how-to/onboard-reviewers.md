@@ -7,7 +7,9 @@ For finding reviewers, please read the [Finding Reviewers](finding-reviewers.md)
 
 New reviewers should fill out the
 [reviewer signup form](https://forms.gle/GHfxvmS47nQFDcBM6) before they start.
-The Peer Review Lead follows up with new signups.
+The Peer Review Lead reviews new signups, excludes spam and inappropriate
+submissions, and emails everyone else a Slack invitation and a link to the
+reviewer guide.
 
 Below, we discuss processes for onboarding reviewers and making sure they are supported during the peer review process.
 
