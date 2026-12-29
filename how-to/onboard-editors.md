@@ -84,7 +84,9 @@ Start with people who already know pyOpenSci or have offered to help:
 
 * People who have filled out the
   [editor signup form](https://forms.gle/VEUxEzN6YmeWSb6t8). The Peer Review
-  Lead can help you find recent responses.
+  Lead reviews those responses, emails people who pass a Slack invitation
+  and a link to the editor guide, and follows up with editor applicants
+  individually. They can help you find recent responses.
 * Our existing reviewer pool.
 * Our
   [contributor pool](https://www.pyopensci.org/our-community/index.html#pyopensci-community-contributors),
@@ -194,8 +196,9 @@ with the rest of onboarding.
 
 ### Slack
 
-* If they're new to the pyOpenSci community, send them a Slack invitation (or
-  ask the Community Manager to do so).
+* If they signed up with the editor form, the Peer Review Lead has already
+  emailed them a Slack invitation. If they still need one, send them a Slack
+  invitation (or ask the Community Manager to do so).
 * Welcome them in Slack and give them access to `#private-editorial-team` and
   any other channels they need.
 * Post a welcome message in the editor channel and ping all editors.
