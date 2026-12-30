@@ -32,7 +32,7 @@ Editors generally should have experience with the pyOpenSci package review proce
 Ideally an editor also has some experience with open-source software that supports the scientific Python community. This experience could be maintaining or contributing to packages. It could also be experience related to usability of open-source software and/or documentation, tutorials, etc. Alternatively, it could involve participation in the broader scientific Python community in another capacity.
 
 ```{note}
-There could be certain situations when an editor is onboarded with less experience! For example, guest editors are less likely to have completed a review for pyOpenSci as they are often recruited from outside the community for their domain expertise. That's ok! The Editor-in-Chief and/or their mentor can can help them learn the process.
+There could be certain situations when an editor is onboarded with less experience! For example, guest editors are less likely to have completed a review for pyOpenSci as they are often recruited from outside the community for their domain expertise. That's ok! The Editor-in-Chief and/or their mentor can help them learn the process.
 
 The above are simply guidelines that we like to follow.
 ```
