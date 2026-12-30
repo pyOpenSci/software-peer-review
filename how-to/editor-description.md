@@ -42,8 +42,8 @@ The above are simply guidelines that we like to follow.
 An editor is responsible for:
 
 - Leading the review process for the package or packages they take on.
-  Regular editors typically lead 3-4 packages a year. Guest editors
-  focus on the review they were recruited for, unless they decide to continue.
+  Editors typically lead 3-4 packages a year. Guest editors focus on the
+  review they were recruited for, unless they decide to continue.
 - Weighing in on group editorial decisions such as whether a package is in scope, and making updates to the pyOpenSci policies.
 
 ```{note}
