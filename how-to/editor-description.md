@@ -23,7 +23,7 @@ New editors, including guest editors, may need extra support on a first review. 
 
 ## Experience needed to become an editor
 
-Editors generally should have experience with the pyOpenSci package review process. This can take the form of:
+Editors generally should have experience with the pyOpenSci package review process or a similar open peer review process. This can take the form of:
 
 - completing a review for _at least_ 1 package for pyOpenSci
 - submitting a package and going through the pyOpenSci review process
