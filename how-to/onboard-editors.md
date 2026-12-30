@@ -3,8 +3,7 @@
 pyOpenSci peer review runs on volunteer editors and reviewers. Finding new
 volunteers is often the trickiest part of the process, so we've built
 resources to help you. This page is for you if you're the Editor in Chief
-(EiC) or the Software Review Lead. It walks you through finding, onboarding,
-inviting to the board, and offboarding editors.
+(EiC) or the Software Review Lead. It walks you through finding, onboarding, managing, and offboarding editors.
 
 ## How we support you
 
@@ -34,26 +33,21 @@ recruit, look for combined expertise in:
 We also work to build a board with people from different backgrounds,
 cultures, genders, and domains.
 
-### Types of editors
+### How editors join
 
-#### New editors start as guests
+Most editors join to handle reviews over time. A **guest editor** is someone
+recruited to lead one specific package review, with the plan to step away
+afterwards. 
 
-A new editor is a guest editor for their first 3 months, or until they
-complete leading their first review process from start to finish. After that review process is complete, you and the current
-editorial board decide whether they become a full editor.
-
-#### Ad hoc guest editors
-
-An ad hoc editor has the specific skills needed to lead a single review.
-You might need one when:
+You might recruit a guest editor when:
 
 * There's a conflict of interest between a package submitter and the
   editorial team (for example, a close colleague of everyone on the team)
 * The editorial board is at capacity with the current review load
 * A review needs a very specialized skill set (a one-off situation)
 
-In these cases, try our internal reviewer sign-up list. Someone who signed up
-to review may be happy to serve as an editor.
+New editors, whether they are guest editors or not, often need extra support and 
+should always be offered mentorship.
 
 ### Experience and mentorship
 
@@ -164,9 +158,10 @@ right form:
 (onboarding-a-new-editor)=
 ## Onboard a new editor
 
-New editors usually start as guest editors. As a member of the Editor in Chief
-team, you work with the Software Review Lead to get them set up. Most of it is
-Slack and a warm welcome. GitHub is the only technical part.
+Onboard every new editor the same way, including guest editors. As a member
+of the Editor in Chief team, you work with the Software Review Lead to get
+them set up. Most of it is Slack and a warm welcome. GitHub is the only
+technical part.
 
 ### Slack
 
@@ -207,27 +202,20 @@ GitHub repository access is managed using GitHub teams. Add the person to a
 team and they will have access to the repositories that team needs. The
 handbook's
 [editorial teams](https://www.pyopensci.org/handbook/community/infrastructure/editorial-teams.html)
-page has a table of every team, what it grants, and how a guest editor can
-join without a team.
+page has a table of every team and what it grants.
 
-**Guest editors** (a new editor during their first review, or an ad hoc
-editor for one review):
+Add every current editor, including guest editors, to the
+[`editorial-board`](https://github.com/orgs/pyOpenSci/teams/editorial-board)
+team. That team grants the repository access they need and lists them on the
+website while they're editing.
 
-* Add them to the
-  [`editorial-board`](https://github.com/orgs/pyOpenSci/teams/editorial-board)
-  team for the duration of their editorial work. The team grants the
-  repository access they need and lists them on the website while they're
-  editing.
-* When that work ends, remove them from the team. Don't add them to an
-  emeritus team unless they later serve on the board and then step down.
-
-**Board editors:** add them to every team that matches their role. Being on
-the parent
+If they take on a specialty role, also add them to every team that matches
+that role. Being on the parent
 [`peer-review-team`](https://github.com/orgs/pyOpenSci/teams/peer-review-team)
 alone doesn't list them.
 
 * [`editorial-board`](https://github.com/orgs/pyOpenSci/teams/editorial-board):
-  a current editor
+  a current editor, including a guest editor
 * [`eic-team`](https://github.com/orgs/pyOpenSci/teams/eic-team): a current
   Editor in Chief
 * [`peer-review-lead`](https://github.com/orgs/pyOpenSci/teams/peer-review-lead):
@@ -298,26 +286,30 @@ only show their first name. You or the new editor can open a pull request to
 [update their name on the website](https://www.pyopensci.org/handbook/community/infrastructure/data-process.html#update-your-name).
 There's no need to edit `editorial-board.yml`.
 
-## Invite a guest editor to join the board
+(check-in-after-a-guest-editors-review)=
+## Check in after a guest editor's review
 
-After 3 months or their first review (whichever comes first), you and the EiC
-assess how it went. Invite other editors to weigh in too.
+After a guest editor finishes their review, the Editor-in-Chief checks in
+with them. 
 
-Once you're confident the guest editor is committed to supporting our review
-process, email them an invitation to join the editorial board using the
+Ask whether they want to continue. A guest editor was recruited for one
+package, so if they want to stay, talk through how editors choose a new
+package to edit. They are already set up with Slack and GitHub access.
+
+If you want a written invitation for them to continue, you can use the
 template below.
 
 ```
 Hi [NAME HERE]:
 
-We would like to formally invite you to join the pyOpenSci editorial board as a full
-member. [*SPECIFIC REASONS FOR INVITATION (mention contributions to pyOpenSci)*].
+We would like to invite you to continue as a pyOpenSci editor. [*SPECIFIC REASONS FOR INVITATION (mention contributions to pyOpenSci)*].
 We think you will make a wonderful addition to our pyOpenSci open review team!
 
-[Here is an onboarding document to help you navigate your first weeks in this role.](https://docs.google.com/document/d/1UfG1Fe5wSiEAObvqNMT4etZ5sx7QXzW0f8mozKyK1NE/edit?tab=t.0)
+[Here is an onboarding document that may still be useful as you continue.](https://docs.google.com/document/d/1UfG1Fe5wSiEAObvqNMT4etZ5sx7QXzW0f8mozKyK1NE/edit?tab=t.0)
 
-[IF GUEST EDITOR: You are familiar with the editor's role, as you've been a guest editor]. We aim for editors to handle reviews for four packages per year
-([IF GUEST EDITOR including the one that you just finished!]).
+You are familiar with the editor's role, as you've already led a review.
+We aim for editors to handle reviews for four packages per year,
+including the one that you just finished.
 We ask that editors make an informal commitment to serve for two years and
 re-evaluate their participation after that.
 On a short-term basis, any editor can decline to handle a package or say,
@@ -336,10 +328,10 @@ OPTIONAL: Some editors also take on bigger projects to support pyOpenSci and
 improve the peer-review process. This is entirely optional, but please let us
 know if you are interested in additional activities that support the organization.
 
-We hope that you'll join our growing editorial board!
+We hope that you'll continue with our editorial team!
 
 Please give this some thought, ask us any questions you have, and let us know
-whether you can join us.
+whether you can continue.
 
 Best,
 [your-name-here], on behalf of the pyOpenSci Editorial Board
@@ -347,26 +339,29 @@ Best,
 
 ### When they say yes
 
-A guest editor is already on the `editorial-board` team, so promoting them
+A guest editor is already on the `editorial-board` team, so continuing
 doesn't require a team change. If they take on a specialty role (Editor in
 Chief, Software Review Lead, or triage), add them to the matching team from
 [GitHub access](#github-access), then update the website using
 [how the website updates](#how-the-website-updates). Announce the good news in
 `#private-editorial-team`.
 
+Because they were recruited for a specific package, walk them through how
+editors choose a new package to edit.
+
 ## Offboard an editor
 
 When an editor steps down, thank them for their work first. Then update
 Slack, GitHub, and the website.
 
-**Guest editors** who have finished their review:
+**Guest editors** who have finished their review and do not plan to continue:
 
 * Remove them from
   [`editorial-board`](https://github.com/orgs/pyOpenSci/teams/editorial-board).
-* Don't add them to an emeritus team. That's only for people who served on
-  the board.
+* Don't add them to an emeritus team. That's only for editors who continued
+  and later stepped down.
 
-**Board editors:**
+**Editors who continued and later step down:**
 
 * Announce that they're stepping down, and thank them, in the `#software-review`
   Slack channel. Then remove them from the `#private-editorial-team` channel.
